@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Report a Security Vulnerability
+    url: mailto:security@cosmicsec.org
+    about: Please strictly use this email to report security flaws instead of opening a public issue.
+  - name: 💬 Community Discussions
+    url: https://github.com/orgs/CosmicSec-Lab/discussions
+    about: Ask questions, share ideas, and engage with other contributors here.

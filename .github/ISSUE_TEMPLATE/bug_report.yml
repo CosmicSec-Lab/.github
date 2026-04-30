@@ -1,0 +1,93 @@
+name: 🐛 Bug Report
+description: Create a bug report to help us improve the platform.
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report! Please provide as much detail as possible.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-flight Checks
+      options:
+        - label: I have read the [Contributing Guidelines](https://github.com/CosmicSec-Lab/.github/blob/main/CONTRIBUTING.md).
+          required: true
+        - label: I have searched for existing issues and could not find a duplicate.
+          required: true
+
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Which repository does this affect?
+      description: Select the specific repository where you encountered the issue.
+      options:
+        - cosmicsec-core
+        - cosmicsec-web
+        - cosmicsec-services
+        - cosmicsec-ai
+        - cosmicsec-deploy
+        - cosmicsec-deepintel
+        - cosmicsec-cli
+        - cosmicsec-docs
+        - cosmicsec-sdk
+        - Multiple / Not Sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: A clear and concise description of what the bug is.
+      placeholder: When I click the scan button, the backend returns a 500 Internal Server Error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this?
+      value: |
+        1. Go to '...'
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Deployment Environment
+      description: How are you running CosmicSec?
+      options:
+        - Docker Compose (Local)
+        - Kubernetes (Production)
+        - Bare Metal
+        - Development (Node/Python)
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs or Screenshots
+      description: Please paste any relevant logs, traces, or screenshots here. (You can drag and drop images).
+      render: shell
+
+  - type: markdown
+    attributes:
+      value: |
+        *Note: If this is a security vulnerability, do NOT use this form. Please email [security@cosmicsec.org](mailto:security@cosmicsec.org).*
